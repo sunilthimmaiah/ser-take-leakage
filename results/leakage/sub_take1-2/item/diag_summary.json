@@ -1,0 +1,14 @@
+{
+ "protocol": "item",
+ "n": 3382,
+ "folds": 10,
+ "logreg_pooled": 55.76581904198699,
+ "xgboost_pooled": 63.30573625073921,
+ "logreg_mean": 55.765,
+ "xgboost_mean": 63.301,
+ "xgboost_by_corpus": {
+  "EmoDB": 74.66960352422907,
+  "RAVDESS": 56.25,
+  "SUBESCO": 62.708333333333336
+ }
+}

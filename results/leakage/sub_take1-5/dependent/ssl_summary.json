@@ -1,0 +1,21 @@
+{
+ "model": "facebook/wav2vec2-xls-r-300m",
+ "layer": 12,
+ "protocol": "dependent",
+ "n": 6982,
+ "folds": 10,
+ "pooled_accuracy": 93.97,
+ "mean_fold_accuracy": 93.97,
+ "sd_fold": 0.75,
+ "macro_f1": 93.99,
+ "kappa": 0.928,
+ "by_corpus": {
+  "EmoDB": 92.73,
+  "RAVDESS": 80.49,
+  "SUBESCO": 95.25
+ },
+ "C_chosen": {
+  "0.1": 9,
+  "1.0": 1
+ }
+}

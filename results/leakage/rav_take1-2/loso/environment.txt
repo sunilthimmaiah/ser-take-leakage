@@ -1,0 +1,8 @@
+python 3.13.16
+tensorflow 2.21.0
+librosa 0.11.0
+numpy 2.4.6
+pandas 2.2.3
+xgboost 3.4.1
+scikit-learn 1.6.1
+GPU /physical_device:GPU:0

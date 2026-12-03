@@ -1,0 +1,14 @@
+{
+ "protocol": "sentence",
+ "n": 2182,
+ "folds": 5,
+ "logreg_pooled": 51.14573785517873,
+ "xgboost_pooled": 62.328139321723185,
+ "logreg_mean": 51.238,
+ "xgboost_mean": 63.00599999999999,
+ "xgboost_by_corpus": {
+  "EmoDB": 75.33039647577093,
+  "RAVDESS": 55.49242424242424,
+  "SUBESCO": 60.416666666666664
+ }
+}

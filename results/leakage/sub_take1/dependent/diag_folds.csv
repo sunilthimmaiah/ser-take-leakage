@@ -1,0 +1,11 @@
+fold,logreg,xgboost,protocol
+1,51.6,58.9,dependent
+2,52.97,68.04,dependent
+3,54.13,64.68,dependent
+4,56.88,62.39,dependent
+5,50.92,66.06,dependent
+6,54.59,64.68,dependent
+7,59.17,62.39,dependent
+8,60.09,65.14,dependent
+9,60.55,67.43,dependent
+10,53.67,62.84,dependent

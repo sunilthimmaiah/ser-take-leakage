@@ -1,0 +1,6 @@
+fold,logreg,xgboost,protocol
+1,52.76,67.48,sentence
+2,50.0,60.0,sentence
+3,51.04,59.36,sentence
+4,50.71,64.3,sentence
+5,51.68,63.89,sentence

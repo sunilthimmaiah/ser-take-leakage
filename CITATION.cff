@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or the fold files, please cite it as below."
+title: "Take leakage in acted speech emotion recognition: code, folds and predictions"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+authors:
+  - family-names: Thimmaiah
+    given-names: Sunil
+    orcid: "https://orcid.org/0000-0003-3786-7970"
+    affiliation: "The National Institute of Engineering, Mysuru; SJC Institute of Technology, Chickballapur; Visvesvaraya Technological University"
+  - family-names: Jayaramu
+    given-names: Raghu
+    affiliation: "The National Institute of Engineering, Mysuru; Visvesvaraya Technological University"
+  - family-names: "N A"
+    given-names: Vinay
+    affiliation: "Dayananda Sagar College of Engineering, Bengaluru; Visvesvaraya Technological University"
+keywords:
+  - speech emotion recognition
+  - data leakage
+  - evaluation protocol
+  - leave-one-speaker-out

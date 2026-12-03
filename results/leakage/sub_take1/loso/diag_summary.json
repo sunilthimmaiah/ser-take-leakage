@@ -1,0 +1,14 @@
+{
+ "protocol": "loso",
+ "n": 2182,
+ "folds": 54,
+ "logreg_pooled": 51.69569202566453,
+ "xgboost_pooled": 55.407882676443634,
+ "logreg_mean": 51.49444444444445,
+ "xgboost_mean": 55.72166666666666,
+ "xgboost_by_corpus": {
+  "EmoDB": 69.38325991189427,
+  "RAVDESS": 53.97727272727273,
+  "SUBESCO": 50.74999999999999
+ }
+}

@@ -1,0 +1,260 @@
+{
+  "pooled_correct": 912,
+  "n": 2182,
+  "n_speakers": 54,
+  "pooled_accuracy": 41.8,
+  "mean_fold_accuracy": 42.98,
+  "sd_fold": 5.22,
+  "ci95": [
+    36.49,
+    49.46
+  ],
+  "macro_precision": 40.98,
+  "macro_recall": 41.26,
+  "macro_f1": 39.84,
+  "kappa": 0.299,
+  "mcc": 0.303,
+  "oof_log_loss": 1.476,
+  "per_class": {
+    "Angry": {
+      "precision": 44.52,
+      "recall": 63.36,
+      "f1": 52.29,
+      "support": 423,
+      "auc": 0.818
+    },
+    "Disgust": {
+      "precision": 29.59,
+      "recall": 16.96,
+      "f1": 21.56,
+      "support": 342,
+      "auc": 0.671
+    },
+    "Fear": {
+      "precision": 52.68,
+      "recall": 43.01,
+      "f1": 47.36,
+      "support": 365,
+      "auc": 0.769
+    },
+    "Happy": {
+      "precision": 37.25,
+      "recall": 36.24,
+      "f1": 36.74,
+      "support": 367,
+      "auc": 0.724
+    },
+    "Neutral": {
+      "precision": 40.08,
+      "recall": 61.16,
+      "f1": 48.43,
+      "support": 327,
+      "auc": 0.845
+    },
+    "Sad": {
+      "precision": 41.74,
+      "recall": 26.82,
+      "f1": 32.65,
+      "support": 358,
+      "auc": 0.746
+    }
+  },
+  "confusion_counts": [
+    [
+      268,
+      35,
+      19,
+      80,
+      13,
+      8
+    ],
+    [
+      120,
+      58,
+      28,
+      55,
+      59,
+      22
+    ],
+    [
+      59,
+      28,
+      157,
+      30,
+      54,
+      37
+    ],
+    [
+      103,
+      33,
+      29,
+      133,
+      51,
+      18
+    ],
+    [
+      10,
+      26,
+      26,
+      16,
+      200,
+      49
+    ],
+    [
+      42,
+      16,
+      39,
+      43,
+      122,
+      96
+    ]
+  ],
+  "error_rates_pct": {
+    "Angry -> Disgust": {
+      "count": 35,
+      "pct": 8.27
+    },
+    "Angry -> Fear": {
+      "count": 19,
+      "pct": 4.49
+    },
+    "Angry -> Happy": {
+      "count": 80,
+      "pct": 18.91
+    },
+    "Angry -> Neutral": {
+      "count": 13,
+      "pct": 3.07
+    },
+    "Angry -> Sad": {
+      "count": 8,
+      "pct": 1.89
+    },
+    "Disgust -> Angry": {
+      "count": 120,
+      "pct": 35.09
+    },
+    "Disgust -> Fear": {
+      "count": 28,
+      "pct": 8.19
+    },
+    "Disgust -> Happy": {
+      "count": 55,
+      "pct": 16.08
+    },
+    "Disgust -> Neutral": {
+      "count": 59,
+      "pct": 17.25
+    },
+    "Disgust -> Sad": {
+      "count": 22,
+      "pct": 6.43
+    },
+    "Fear -> Angry": {
+      "count": 59,
+      "pct": 16.16
+    },
+    "Fear -> Disgust": {
+      "count": 28,
+      "pct": 7.67
+    },
+    "Fear -> Happy": {
+      "count": 30,
+      "pct": 8.22
+    },
+    "Fear -> Neutral": {
+      "count": 54,
+      "pct": 14.79
+    },
+    "Fear -> Sad": {
+      "count": 37,
+      "pct": 10.14
+    },
+    "Happy -> Angry": {
+      "count": 103,
+      "pct": 28.07
+    },
+    "Happy -> Disgust": {
+      "count": 33,
+      "pct": 8.99
+    },
+    "Happy -> Fear": {
+      "count": 29,
+      "pct": 7.9
+    },
+    "Happy -> Neutral": {
+      "count": 51,
+      "pct": 13.9
+    },
+    "Happy -> Sad": {
+      "count": 18,
+      "pct": 4.9
+    },
+    "Neutral -> Angry": {
+      "count": 10,
+      "pct": 3.06
+    },
+    "Neutral -> Disgust": {
+      "count": 26,
+      "pct": 7.95
+    },
+    "Neutral -> Fear": {
+      "count": 26,
+      "pct": 7.95
+    },
+    "Neutral -> Happy": {
+      "count": 16,
+      "pct": 4.89
+    },
+    "Neutral -> Sad": {
+      "count": 49,
+      "pct": 14.98
+    },
+    "Sad -> Angry": {
+      "count": 42,
+      "pct": 11.73
+    },
+    "Sad -> Disgust": {
+      "count": 16,
+      "pct": 4.47
+    },
+    "Sad -> Fear": {
+      "count": 39,
+      "pct": 10.89
+    },
+    "Sad -> Happy": {
+      "count": 43,
+      "pct": 12.01
+    },
+    "Sad -> Neutral": {
+      "count": 122,
+      "pct": 34.08
+    }
+  },
+  "per_corpus": {
+    "EmoDB": {
+      "correct": 220,
+      "n": 454,
+      "accuracy": 48.46,
+      "macro_precision": 43.67,
+      "macro_recall": 44.67,
+      "macro_f1": 43.84
+    },
+    "RAVDESS": {
+      "correct": 166,
+      "n": 528,
+      "accuracy": 31.44,
+      "macro_precision": 35.96,
+      "macro_recall": 35.59,
+      "macro_f1": 30.61
+    },
+    "SUBESCO": {
+      "correct": 526,
+      "n": 1200,
+      "accuracy": 43.83,
+      "macro_precision": 43.02,
+      "macro_recall": 43.83,
+      "macro_f1": 41.48
+    }
+  }
+}

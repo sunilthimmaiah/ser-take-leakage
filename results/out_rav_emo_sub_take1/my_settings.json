@@ -1,0 +1,23 @@
+{
+  "corr_threshold": 0.9,
+  "pca_variance": 0.95,
+  "rfe_k": 12,
+  "xgb": {
+    "n_estimators": 100,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "importance_type": "gain"
+  },
+  "units": 64,
+  "dropout": 0.3,
+  "lr": 0.001,
+  "batch": 32,
+  "max_epochs": 100,
+  "patience": 15,
+  "max_frames": 1000,
+  "vad": "teo",
+  "teo_hi": 0.003,
+  "teo_lo": 0.0003
+}
